@@ -1,0 +1,8 @@
+{
+    "App":  "client",
+    "DisplayName":  "Ujian Alfa Centauri",
+    "ExeName":  "CBT.Client.exe",
+    "InstallDir":  "C:\\AlfaCentauri\\ExamClient",
+    "Version":  "1.0.8",
+    "Publisher":  "SMA Alfa Centauri - Yayasan Taqwa Cerdas Kreatif"
+}
